@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\курсовая робота\files\bin\Debug\net8.0\MusicManager.exe
+C:\Users\User\Desktop\курсовая робота\files\bin\Debug\net8.0\MusicManager.deps.json
+C:\Users\User\Desktop\курсовая робота\files\bin\Debug\net8.0\MusicManager.runtimeconfig.json
+C:\Users\User\Desktop\курсовая робота\files\bin\Debug\net8.0\MusicManager.dll
+C:\Users\User\Desktop\курсовая робота\files\bin\Debug\net8.0\MusicManager.pdb
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.AssemblyInfo.cs
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.dll
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\refint\MusicManager.dll
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.pdb
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\MusicManager.genruntimeconfig.cache
+C:\Users\User\Desktop\курсовая робота\files\obj\Debug\net8.0\ref\MusicManager.dll
